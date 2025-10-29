@@ -1,0 +1,38 @@
+# Compiled files
+target/
+*.class
+*.jar
+*.war
+
+# SQLite Database
+*.db
+*.db-journal
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# Logs
+*.log
+logs/
+
+# 🔒 SECURITY - Never commit these files
+.env
+.env.local
+.env.production
+application-local.yml
+application-dev.yml
+application-secrets.yml
+*-secrets.yml
+
+# API Keys (extra safety)
+*api-key*
+*apikey*
+*secret*
